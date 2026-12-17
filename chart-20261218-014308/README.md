@@ -1,0 +1,1 @@
+No chart was available at the time of extraction. No data could be extracted or reported.
