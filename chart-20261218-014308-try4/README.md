@@ -1,0 +1,1 @@
+No chart or assignment ID was available. No data could be extracted.

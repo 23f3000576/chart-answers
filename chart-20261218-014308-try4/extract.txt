@@ -1,0 +1,1 @@
+No chart was shown. No extraction script is possible. If a chart appears, use OCR or SVG parsing to extract the 12 revenue values and assignment ID.
