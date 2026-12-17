@@ -1,0 +1,1 @@
+No chart or assignment ID was available on the page. No data could be extracted.
