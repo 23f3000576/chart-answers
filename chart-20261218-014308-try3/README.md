@@ -1,0 +1,1 @@
+No chart or assignment data was available at the time of extraction. No report could be generated.
