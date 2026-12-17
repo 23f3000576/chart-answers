@@ -1,0 +1,7 @@
+Instructions: 
+1. Wait for the chart to open and become visible on the assignment page.
+2. Extract the assignment ID and the exact revenue values for all 12 dates from the chart (using chart_data, network JSON, or SVG as available).
+3. Format the output as a JSON object: {"assignment":"YOUR-ID","values":{"D01":12345,"D02":67890,...}}
+4. Save as report.json and commit with README.md and extract.txt.
+
+Note: No chart was available during this run, so no data could be extracted.

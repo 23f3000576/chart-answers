@@ -1,0 +1,1 @@
+No chart data was available during this run. The chart_data object was empty, and no assignment ID or values could be extracted from the page, network, or SVG. Please re-run the agent when the chart is open and visible.
