@@ -1,0 +1,1 @@
+No chart was available at the time of extraction. No data could be extracted. This file is included as required by the assignment instructions.

@@ -1,0 +1,1 @@
+Checked the chart_data, network JSON, and page for any chart or data. No chart or data was available. If a chart appears, use chart_data or SVG to extract 12 date values as instructed.
