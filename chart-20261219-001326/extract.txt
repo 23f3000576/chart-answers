@@ -1,0 +1,1 @@
+Checked chart_data, network JSON, SVG, and screenshots. No chart or values were available. If chart appears, extract assignment ID and 12 date values as instructed.
