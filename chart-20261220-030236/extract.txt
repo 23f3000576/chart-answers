@@ -1,0 +1,13 @@
+How these values were extracted (instructions another agent can follow)
+=====================================================================
+1. Open the GA6 page, wait for 'The chart without a CSV' to open, and click 'Open your chart'.
+2. Read the assignment ID shown on the chart.
+3. For every date code (D01, D02, ...), read the exact value: prefer data labels, tooltips,
+   SVG/data attributes or chart-library data; otherwise compute it from the SVG geometry
+   using the axis ticks (linear interpolation) and round to a whole number.
+4. Write report.json as {"assignment": ID, "values": {date_code: integer}}.
+5. Commit report.json, README.md and extract.txt together and submit the blob permalink
+   (with the full commit ID) to report.json.
+
+Notes from this run:
+1. Located the 'points' array in the JavaScript code, which lists each date's 'bucket' value. 2. Determined from the axis and code that each bucket represents $5,000. 3. Multiplied each bucket value by 5,000 to get the revenue for each date. 4. Compiled the results into the required JSON format.
