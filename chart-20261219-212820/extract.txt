@@ -1,0 +1,1 @@
+Checked chart_data, network JSON, and page screenshot. No chart or assignment ID was available, so no extraction was possible.
